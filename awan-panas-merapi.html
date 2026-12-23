@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Awan Panas Guguran Gunung Merapi, 19–22 Desember 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Lora:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue: #00599A;
+    --red: #c92b2c;
+    --gold: #F3C727;
+    --ink: #1a1a1a;
+    --line: #e4e4e4;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Lora', serif;
+    font-weight: 400;
+    background: #fff;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 28px; }
+
+  .keyword {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--red);
+    letter-spacing: .12em;
+    font-size: 13px;
+  }
+  h1 {
+    font-family: 'Lora', serif;
+    font-weight: 700;
+    font-size: clamp(20px, 3.4vw, 28px);
+    line-height: 1.25;
+    margin: 6px 0 4px;
+    color: #000;
+  }
+  .date {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--blue);
+    letter-spacing: .04em;
+    margin-bottom: 18px;
+  }
+
+  .track-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+  .track-head .hint { font-family: 'PT Sans', sans-serif; font-weight: 400; font-size: 11px; color: #777; }
+  .nav-btns { display: flex; gap: 6px; }
+  .nav-btns button {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid var(--blue);
+    background: #fff;
+    color: var(--blue);
+    cursor: pointer;
+    line-height: 1;
+  }
+  .nav-btns button:hover { background: var(--blue); color: #fff; }
+
+  .track {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    align-items: flex-start;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 10px;
+  }
+  .track::-webkit-scrollbar { height: 7px; }
+  .track::-webkit-scrollbar-thumb { background: #c9c9c9; border-radius: 4px; }
+  .card {
+    flex: 0 0 calc(50% - 7px);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+    scroll-snap-align: start;
+  }
+  .card video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    object-fit: contain;
+  }
+  .card-body { padding: 10px 12px 12px; border-top: 1px solid var(--line); }
+  .chip {
+    display: inline-block;
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--red);
+    background: #fdf2f2;
+    border: 1px solid #f3d2d2;
+    border-radius: 999px;
+    padding: 1px 9px;
+    margin-bottom: 6px;
+  }
+  .card h3 {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--blue);
+    margin-bottom: 4px;
+  }
+  .card p { font-family: 'PT Sans', sans-serif; font-weight: 400; font-size: 12.5px; line-height: 1.55; margin: 0; }
+
+  @media (max-width: 480px) {
+    .card { flex-basis: 100%; }
+    .track-head .hint { font-size: 10px; }
+  }
+
+  footer {
+    margin-top: 22px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    color: #555;
+  }
+  footer .brand { font-weight: 700; color: var(--red); text-transform: uppercase; letter-spacing: .1em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="keyword">Erupsi Gunung Api</div>
+  <h1>Awan Panas Guguran Gunung Merapi</h1>
+  <div class="date">19–22 Desember 2026</div>
+
+  <div class="track-head">
+    <span class="hint">Geser untuk melihat rekaman lainnya</span>
+    <div class="nav-btns">
+      <button type="button" onclick="scrollTrack(-1)" aria-label="Geser ke kiri">&#8249;</button>
+      <button type="button" onclick="scrollTrack(1)" aria-label="Geser ke kanan">&#8250;</button>
+    </div>
+  </div>
+
+  <div class="track" id="track">
+
+    <div class="card">
+      <video controls preload="metadata" src="video/20261219-0656.mp4"></video>
+      <div class="card-body">
+        <span class="chip">Sabtu, 19 Des 2026</span>
+        <h3>06:56 WIB</h3>
+        <p>Jarak luncur 500 m • Amplitudo 24 mm • Durasi 169,21 detik<br>Mengarah barat daya (hulu Kali Krasak).</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <video controls preload="metadata" src="video/20261219-0713.mp4"></video>
+      <div class="card-body">
+        <span class="chip">Sabtu, 19 Des 2026</span>
+        <h3>07:13 WIB</h3>
+        <p>Jarak luncur 500 m • Amplitudo 10 mm • Durasi 133,62 detik<br>Mengarah barat daya (hulu Kali Krasak).</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <video controls preload="metadata" src="video/20261219-0736.mp4"></video>
+      <div class="card-body">
+        <span class="chip">Sabtu, 19 Des 2026</span>
+        <h3>07:36 WIB</h3>
+        <p>Jarak luncur 1.300 m • Amplitudo 10 mm • Durasi 204 detik<br>Mengarah barat daya (hulu Kali Krasak).</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <video controls preload="metadata" src="video/20261219-0743.mp4"></video>
+      <div class="card-body">
+        <span class="chip">Sabtu, 19 Des 2026</span>
+        <h3>07:43 WIB</h3>
+        <p>Jarak luncur 1.700 m • Amplitudo 24 mm • Durasi 165,15 detik<br>Mengarah barat daya (hulu Kali Krasak).</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <video controls preload="metadata" src="video/20261219-1342.mp4"></video>
+      <div class="card-body">
+        <span class="chip">Sabtu, 19 Des 2026</span>
+        <h3>13:42 WIB</h3>
+        <p>Jarak luncur 1.600 m • Amplitudo 80 mm • Durasi 231,51 detik<br>Mengarah barat (hulu Kali Sat/Putih).</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <video controls preload="metadata" src="video/20261219-1947.mp4"></video>
+      <div class="card-body">
+        <span class="chip">Sabtu, 19 Des 2026</span>
+        <h3>19:47 WIB</h3>
+        <p>Jarak luncur 1.000 m • Amplitudo 39 mm • Durasi 81,14 detik<br>Mengarah barat daya (hulu Kali Krasak).</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <video controls preload="metadata" src="video/20261220-2001.mp4"></video>
+      <div class="card-body">
+        <span class="chip">Minggu, 20 Des 2026</span>
+        <h3>20:01–20:10 WIB</h3>
+        <p>Empat kejadian beruntun, visual berkabut.<br>20:01 — 2.000 m, 80 mm, 131,78 detik<br>20:04 — 2.000 m, 80 mm, 112,14 detik<br>20:06 — 2.000 m, 80 mm, 177,52 detik<br>20:10 — 2.500 m, 80 mm, 135,99 detik</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <video controls preload="metadata" src="video/20261220-2255.mp4"></video>
+      <div class="card-body">
+        <span class="chip">Minggu, 20 Des 2026</span>
+        <h3>22:55 WIB</h3>
+        <p>Jarak luncur 2.000 m • Amplitudo 80 mm • Durasi 114 detik<br>Mengarah barat daya (hulu Kali Sat/Putih).</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <video controls preload="metadata" src="video/20261221-0329.mp4"></video>
+      <div class="card-body">
+        <span class="chip">Senin, 21 Des 2026</span>
+        <h3>03:29 WIB</h3>
+        <p>Jarak luncur 2.000 m • Amplitudo 60 mm • Durasi 124,4 detik<br>Mengarah barat daya (hulu Kali Sat/Putih).</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <video controls preload="metadata" src="video/20261221-0525.mp4"></video>
+      <div class="card-body">
+        <span class="chip">Senin, 21 Des 2026</span>
+        <h3>05:25 WIB</h3>
+        <p>Jarak luncur 2.000 m • Amplitudo 26 mm • Durasi 146,76 detik<br>Mengarah barat daya (hulu Kali Sat/Putih).</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <video controls preload="metadata" src="video/20261221-0541.mp4"></video>
+      <div class="card-body">
+        <span class="chip">Senin, 21 Des 2026</span>
+        <h3>05:41 WIB</h3>
+        <p>Jarak luncur 2.000 m • Amplitudo 28 mm • Durasi 131,73 detik<br>Mengarah barat daya (hulu Kali Sat/Putih).</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <video controls preload="metadata" src="video/20261222-1956.mp4"></video>
+      <div class="card-body">
+        <span class="chip">Selasa, 22 Des 2026</span>
+        <h3>19:56 WIB</h3>
+        <p>Jarak luncur 2.000 m • Amplitudo 29,97 mm • Durasi 174,92 detik<br>Mengarah selatan (hulu Kali Boyong).</p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer><span class="brand">Sumber: Badan Geologi, Kementerian ESDM.</span> Status Gunung Merapi: Siaga (Level III).</footer>
+
+</div>
+
+<script>
+function scrollTrack(dir) {
+  const track = document.getElementById('track');
+  track.scrollBy({ left: dir * (track.clientWidth + 14), behavior: 'smooth' });
+}
+</script>
+</body>
+</html>
